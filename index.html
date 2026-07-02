@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Lina ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Pantalla de bloqueo -->
+    <div id="lockScreen" class="lock-screen">
+        <div class="lock-container">
+            <div class="name-header">LINA...</div>
+            <div class="heart-animation">💝</div>
+            <h1>Feliz Cumpleaños Lina...</h1>
+            <p class="subtitle">Responde estas preguntas paras Continuar:</p>
+            
+            <form id="securityForm" class="security-form">
+                <div class="question">
+                    <label for="q1">Mitológico, cuanto más sabio, más colas muestra. ¿Qué es?</label>
+                    <div class="input-with-icon">
+                        <input type="text" id="q1" placeholder="Escribe la respuesta..." required>
+                        <span class="check-icon" id="check1"></span>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <label for="q2">"La primera cancion fue muy apropiada para ese primer encuentro". ¿Quién la canta?</label>
+                    <div class="input-with-icon">
+                        <input type="text" id="q2" placeholder="Nombre del artista..." required>
+                        <span class="check-icon" id="check2"></span>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <label for="q3">Es inquieta, es traviesa, es...</label>
+                    <div class="input-with-icon">
+                        <input type="text" id="q3" placeholder="Escribe la respuesta..." required>
+                        <span class="check-icon" id="check3"></span>
+                    </div>
+                </div>
+                
+                <div class="counter" id="counter">0 de 3 respuestas correctas</div>
+                
+                <button type="submit" class="unlock-btn" id="unlockBtn" disabled>
+                    <span>Siguiente ➜</span>
+                </button>
+            </form>
+            
+            <p id="errorMsg" class="error-message"></p>
+        </div>
+    </div>
+
+    <!-- Contenido principal (oculto inicialmente) -->
+    <div id="mainContent" class="main-content hidden">
+        <header class="header">
+            <h1 class="title">Feliz Cumpleaños💖</h1>
+            <p class="date">3 de Julio</p>
+        </header>
+
+        <section class="message-section">
+            <div class="message-card">
+                <h2>Para ti, en tu día especial...</h2>
+                <p class="main-message">
+                    Hoy el mundo es más brillante por tu cumpleaños. 
+                    Gracias por ser como eres, por amar, por reir y nunca dejar de soñar.
+                    sigue disfrutando de la vida, te lo mereces.
+                    ¡Que este nuevo año de vida te traiga toda la felicidad que Deseas! 🎂✨
+                </p>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="section-title">ASI VIVES TU LA VIDA 📸</h2>
+            <p class="gallery-hint">Haz clic en cada foto para ver el mensaje</p>
+            
+            <div class="gallery">
+                <div class="photo-card" data-message="Que Dios te siga llenando de bendiciones en este nuevo año de vida. Tu fe es inspiradora. 🙏">
+                    <img src="assets/1.png" alt="Foto 1" class="gallery-image">
+                    <div class="message-overlay">
+                        <p class="message-text"></p>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-message="Tu familia es el regalo más hermoso que la vida te dio. Celebrar tu vida es celebrar ese amor tan especial. 💝">
+                    <img src="assets/2.png" alt="Foto 2" class="gallery-image">
+                    <div class="message-overlay">
+                        <p class="message-text"></p>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-message="Disfruta cada momento, vive cada día con alegría. La vida es hermosa cuando se vive con tu corazón. ✨">
+                    <img src="assets/3.png" alt="Foto 3" class="gallery-image">
+                    <div class="message-overlay">
+                        <p class="message-text"></p>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-message="la vida es el  regalo más hermoso, elmayor regalo y el reflejo de tu amor por Vivirla. 🎂❤️">
+                    <img src="assets/4.png" alt="Foto 4" class="gallery-image">
+                    <div class="message-overlay">
+                        <p class="message-text"></p>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-message="Que este nuevo año te traiga tantas alegrías como las que tú das. Te mereces todo lo mejor. 🎉">
+                    <img src="assets/5.jpeg" alt="Foto 5" class="gallery-image">
+                    <div class="message-overlay">
+                        <p class="message-text"></p>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-message="Hoy celebramos la vida de una mujer increíble: amante de Dios, devota de su familia y feliz disfrutando cada momento. 🎂">
+                    <img src="assets/6.png" alt="Foto 6" class="gallery-image">
+                    <div class="message-overlay">
+                        <p class="message-text"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p class="footer-message">FELIZ CUMPLEAÑOS</p>
+            <p class="footer-date">3 de Julio, 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
